@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expressive speech · Reference rig</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css"></head>
+<body><header><strong>Reference rig</strong><span>TypeScript SDK</span></header>
+<main><section class="visual"><div class="portrait"><canvas width="800" height="960" id="canvas" aria-label="Animated face"></canvas>
+<div id="notice" role="status">Preparing the portrait…</div></div><p>2D illustration · Drag to turn or nod. Drag at either edge or Shift-drag to tilt. Double-click to reset.</p></section>
+<section class="desk"><small>Interactive example</small><h1>Expressive <i>speech</i></h1>
+<div class="source"><button id="sample">Test tones</button><label class="file">Open audio<input id="audio" type="file" accept="audio/*"></label></div>
+<p id="line"></p><div class="track"><canvas id="wave" width="1120" height="128" aria-hidden="true"></canvas>
+<input id="time" type="range" min="0" step="1" value="0" aria-label="Playback position" disabled></div>
+<div class="transport"><button id="play" disabled>Play</button><button id="restart" disabled>Restart</button><button id="stop" disabled>Stop</button><output id="elapsed">0.00 s</output></div>
+<div class="timing"><span id="mode"></span><label class="file">Add timings<input id="timing" type="file" accept=".json"></label></div>
+<div id="error" role="alert"></div>
+<div class="readout"><div><small>Current sound</small><div id="phone">—</div><span id="action">Rest</span></div><div id="meters"></div></div>
+<p class="note">Choose a recording up to 3 minutes long. Add phoneme timings for precise lip shapes. Your files stay in this browser.</p>
+</section></main><script type="module" src="./main.js"></script></body></html>

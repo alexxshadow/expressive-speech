@@ -1,0 +1,25 @@
+:root{--ink:#391c27;--muted:#72545a;--rose:#9c3550;--line:#e9d3cd;--paper:#fffdf9;--soft:#f9e7e3;font:15px Body,system-ui,sans-serif;color:var(--ink);background:#fff8f3}
+*{box-sizing:border-box}body{max-width:1200px;margin:auto;padding:0 4vw}header,main,.source,.transport,.timing,.options,.orbit,.readout{display:flex;align-items:center;gap:12px}
+header{justify-content:space-between;border-bottom:1px solid var(--line);padding:25px 0;font-size:14px}header strong{font-weight:500;letter-spacing:.08em}header span,small{color:var(--rose);text-transform:uppercase;font-size:11px;letter-spacing:.17em}a,.file{color:var(--rose);text-underline-offset:4px;cursor:pointer}
+main{gap:6%;padding:4vh 0;align-items:center}.visual{width:47%;min-width:0}.desk{width:47%;min-width:0}
+.portrait{position:relative;border-radius:25px;overflow:hidden;background:#382f34;aspect-ratio:5/6}#canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+.orbit{position:absolute;left:15%;bottom:16px;right:15%;border:1px solid #ffffff3b;background:#1e161ab8;backdrop-filter:blur(12px);padding:9px 18px;color:white;border-radius:30px;font-size:12px}
+.orbit input{width:0;flex:1;accent-color:#f9e7e3}.orbit output{width:32px;text-align:right}#notice{position:absolute;inset:0;padding:30% 10% 0;text-align:center;color:var(--paper);background:#362e30}
+h1{font:normal clamp(38px,4.25vw,62px)/1.06 Display,Georgia,serif;letter-spacing:-.04em;margin:10px 0 28px}h1 i{color:var(--rose)}
+button,select,.file{font:inherit;font-size:14px;border:1px solid var(--line);padding:11px 16px;border-radius:24px;color:var(--ink);background:var(--paper);cursor:pointer;position:relative;white-space:nowrap;min-width:0}
+select{max-width:100%;text-overflow:ellipsis}.file{overflow:hidden}.file input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}
+button:hover,.file:hover,select:hover{border-color:var(--rose)}:focus-visible,.file:focus-within{outline:3px solid var(--rose);outline-offset:3px}button:disabled{opacity:.5}
+.source>:first-child{flex:1}.source .file{flex-shrink:0}#play{background:var(--rose);color:white;border-color:var(--rose);min-width:94px}
+p{font-size:14px;line-height:1.5;color:var(--muted)}#line{min-height:42px;margin:18px 0}
+.track{position:relative;background:var(--soft);border-radius:12px;padding:4px 8px}#wave{display:block;width:100%;height:60px}
+input[type=range]{cursor:pointer;margin:0;accent-color:var(--rose)}#time{display:block;position:absolute;width:100%;inset:0;height:100%;opacity:.001} .track:focus-within{outline:2px solid var(--rose)}
+.transport{margin-top:16px;gap:8px}#elapsed,.options span{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px}
+.timing{margin:13px 0;justify-content:space-between;font-size:13px;color:var(--muted)}.timing .file{border:0;background:none;color:var(--rose);padding:5px 0;text-decoration:underline;text-underline-offset:4px}
+.readout{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;justify-content:space-between}.readout small{font-size:10px}
+#phone{font:46px/1.25 Display,Georgia,serif}#action,.note,.visual p,.options select{font-size:12px;color:var(--muted)}#meters{width:58%;display:grid;grid-template-columns:1fr 1.2fr 28px;gap:8px;align-items:center;font-size:12px}
+meter{width:100%;height:10px;border:none;appearance:none;background:var(--soft);border-radius:4px}meter::-webkit-meter-bar{background:var(--soft);border:0}meter::-webkit-meter-optimum-value{background:var(--rose);border-radius:3px}#meters output{text-align:right;font-variant-numeric:tabular-nums}
+.options{padding:12px 0;gap:6px}.options select{padding:6px 10px;background:transparent}.note{max-width:46ch;margin:18px 0 0}#error{font-size:13px;color:var(--rose)}
+@media(max-width:790px){
+body{max-width:540px;padding:0 18px}header{padding:15px 0;font-size:12px}main{display:block;padding:16px 0 30px}.visual,.desk{width:100%}.portrait{width:min(100%,36vh);margin:auto;border-radius:18px}.orbit{left:6%;right:6%;bottom:6px;padding:5px 10px}
+.options{justify-content:center}.options span{margin-left:4px}.desk>small{display:none}h1{font-size:34px;margin:8px 0 12px}.transport{gap:5px}.transport button{padding:9px 12px}#play{min-width:64px}#elapsed{font-size:11px}#line{min-height:0;margin:10px 0}.readout{padding:14px 0}#meters{gap:5px}.visual p{text-align:center}#wave{height:42px}.source{gap:6px}select,.file{font-size:13px;padding:10px}.timing{margin:8px 0}
+}
